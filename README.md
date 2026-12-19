@@ -2,13 +2,13 @@
 
 Windows için ekran paylaşımı ve kullanıcı onayıyla uzaktan destek uygulaması.
 
-**Beta 1 · 1.0.0-beta.1 · Yapı 20261218.2 · Windows x64 · Kurulum**
+**Beta 1 · 1.0.0-beta.1 · Yapı 20261219.1 · Windows x64 · Kurulum**
 
-İki bilgisayara da yeni setup’ı kurun. Bağlantı biçimi değiştiği için eski Beta 1 yapılarıyla karışık kullanım desteklenmez. `20261218.2` açık temalı yeni arayüzü ve yenilenmiş marka simgesini içerir.
+İki bilgisayara da yeni setup’ı kurun. Bağlantı protokolü 10'a yükseltildiği için eski Beta 1 yapılarıyla karışık kullanım desteklenmez. `20261219.1` bağlantı ayrıntıları panelini, son oturum özetli tanılama raporunu, ağ testini ve ikili kanaldan dosya aktarımı 2.0'ı getirir; arayüz token'ları siteyle eşitlendi.
 
 **Windows 11 uyumluluk notu (6 Ekim 2026):** Mevcut Beta 1 imzasızdır. Akıllı Uygulama Denetimi uygulamanın açılmasını tamamen engelleyebilir; imzalı paket henüz yayımlanmadı. Yeniden indirme veya güvenli mod bu engeli çözmez. Windows güvenlik korumalarını açık bırakın.
 
-[Windows kurulumunu indir](https://github.com/meruem-sma/rk-screen-downloads/releases/download/v1.0.0-beta.1/RK-Screen-Setup-1.0.0-beta.1.exe?rk=a94489c7acd781ab) · [Sürüm notları](https://github.com/meruem-sma/rk-screen-downloads/releases/tag/v1.0.0-beta.1) · [Web sitesi](https://rkscreen.com.tr)
+[Windows kurulumunu indir](https://github.com/meruem-sma/rk-screen-downloads/releases/download/v1.0.0-beta.1/RK-Screen-Setup-1.0.0-beta.1.exe?rk=2e55264d34fa46b5) · [Sürüm notları](https://github.com/meruem-sma/rk-screen-downloads/releases/tag/v1.0.0-beta.1) · [Web sitesi](https://rkscreen.com.tr)
 
 ## Kullanım
 
@@ -21,9 +21,9 @@ Windows için ekran paylaşımı ve kullanıcı onayıyla uzaktan destek uygulam
 
 - Ekran paylaşımı ve izin verilen oturumlarda klavye/fare kontrolü.
 - Ağ ve işlemci koşullarına göre uyarlanan kalite profilleri.
-- Adlandırılmış işaretçiler, sohbet ve dosya aktarımı.
+- Adlandırılmış işaretçiler, sohbet ve ikili kanaldan dosya aktarımı.
 - Kullanıcı tarafından yönetilen pano ve kontrol izinleri.
-- Açık arayüz ve bağlantı durum göstergeleri.
+- Açık arayüz, bağlantı durum göstergeleri, bağlantı ayrıntıları paneli ve son oturum özetli tanılama raporu.
 
 ## Beta sınırları
 
@@ -31,7 +31,7 @@ Bu sürüm test amaçlıdır. İki fiziksel bilgisayarda farklı ağlarda uzun s
 
 Uygulama henüz kod imzalama sertifikasına sahip değildir; Windows tanınmayan yayıncı uyarısı gösterebilir. Yönetici uygulamaları ve UAC güvenli masaüstü normal kullanıcı yetkisiyle kontrol edilemeyebilir.
 
-Bağlantı kurulumu genel PeerJS/STUN hizmetlerine bağlıdır; çalışan varsayılan TURN yoktur. İsteğe bağlı TURN yapılandırılabilir. Özel bağlantı altyapısı ve kalıcı doğrulanmış cihaz kimliği henüz sunulmaz. Bağlantı isteğini yalnızca tanıdığınız kişiler için onaylayın. Bağımsız güvenlik denetimi tamamlanmış değildir.
+Bağlantı kurulumu genel PeerJS/STUN hizmetlerine bağlıdır; çalışan varsayılan TURN yoktur. Ayarlar'daki ağ testi doğrudan (STUN) ve ayarlanmışsa aktarmalı (TURN) adayları dener; bağlantıyı garanti etmez. İsteğe bağlı TURN yapılandırılabilir. Özel bağlantı altyapısı ve kalıcı doğrulanmış cihaz kimliği henüz sunulmaz. Bağlantı isteğini yalnızca tanıdığınız kişiler için onaylayın. Bağımsız güvenlik denetimi tamamlanmış değildir.
 
 ## Dosya doğrulama
 
@@ -47,6 +47,6 @@ Bu depo yalnızca yayın dosyaları ve sürüm açıklamaları içindir. Uygulam
 
 ### Code signing policy
 
-[Kod imzalama politikası](https://github.com/meruem-sma/rk-screen/blob/main/CODE-SIGNING-POLICY.md) ve [gizlilik bilgileri](https://github.com/meruem-sma/rk-screen/blob/main/PRIVACY.md) kaynak deposundadır. Güncel yapı **20261218.2**; bakım sorumlusunun kararıyla ücretsiz imzasız setup dağıtımı sürer. Ücretli hizmet veya başvuru yapılmaz. Kurulum biçimini değiştirmek Windows güven değerlendirmesini kaldırmaz.
+[Kod imzalama politikası](https://github.com/meruem-sma/rk-screen/blob/main/CODE-SIGNING-POLICY.md) ve [gizlilik bilgileri](https://github.com/meruem-sma/rk-screen/blob/main/PRIVACY.md) kaynak deposundadır. Güncel yapı **20261219.1**; bakım sorumlusunun kararıyla ücretsiz imzasız setup dağıtımı sürer. Ücretli hizmet veya başvuru yapılmaz. Kurulum biçimini değiştirmek Windows güven değerlendirmesini kaldırmaz.
 
 Hata bildirirken uygulama sürümünü, Windows sürümünü ve sorunu yeniden oluşturma adımlarını yazın. Özel dosyalarınızı, cihaz kimliğinizi veya oturum bilgilerinizi herkese açık paylaşımlara eklemeyin.
